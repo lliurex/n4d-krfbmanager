@@ -1,0 +1,15 @@
+{
+    "SETUP": {
+        "type": "python",
+        "path": "KrfbManager.py",
+        "class": "KrfbManager"
+    },
+    "METHODS": {
+        "set_krfb_config": {
+            "allowed_groups": [
+                "sudo",
+                "admins"
+            ]
+        }
+    }
+}
