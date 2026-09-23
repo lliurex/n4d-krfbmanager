@@ -1,0 +1,16 @@
+Source: n4d-krfbmanager
+Section: python
+Priority: standard
+Maintainer: Equipo LliureX <lliurex@gva.es> 
+Build-Depends: debhelper (>=10)
+Standards-Version: 4.1.2
+Homepage: http://lliurex.net
+Vcs-Browser: https://github.com/lliurex/n4d-epoptes-desktop
+
+Package: n4d-krfbmanager
+Architecture: all
+Depends: ${shlibs:Depends}, ${misc:Depends}, ${python3:Depends}, n4d
+Recommends: krfb
+Description: N4D plugin to manage krfb user configurations
+  This plugin creates krfb configuration file for users on demand.
+
