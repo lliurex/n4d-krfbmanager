@@ -8,7 +8,8 @@
         "set_krfb_config": {
             "allowed_groups": [
                 "sudo",
-                "admins"
+                "admins",
+		"teachers"
             ]
         }
     }
