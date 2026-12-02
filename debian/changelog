@@ -1,3 +1,9 @@
+n4d-krfbmanager (0.1.2) noble; urgency=medium
+
+  * Adding teachers to allowed groups 
+
+ -- Hector Garcia Huerta <hectorgh@gmail.com>  Wed, 02 Dec 2026 19:49:58 +0100
+
 n4d-krfbmanager (0.1.1) noble; urgency=medium
 
   * Initial release. 
